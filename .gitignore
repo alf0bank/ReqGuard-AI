@@ -1,0 +1,17 @@
+.env
+.venv/
+__pycache__/
+reports/
+*.pyc
+.env.*
+!.env.example
+.streamlit/secrets.toml
+.DS_Store
+*.zip
+# Contest source and reports are not public by default
+requirements.md
+reqguard-audit*.json
+reqguard-report*.md
+*.env
+*.pem
+*.key
